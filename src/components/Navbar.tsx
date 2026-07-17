@@ -54,7 +54,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-2.5 group shrink-0">
             <div className="relative w-10 h-10 rounded-xl overflow-hidden bg-black group-hover:scale-105 transition-transform shadow-md">
               <Image
-                src="/images/kornu-logo.png"
+                src="/logo.avif"
                 alt="KörNu Trafikskola logotyp"
                 fill
                 sizes="40px"

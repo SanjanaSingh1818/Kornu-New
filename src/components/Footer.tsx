@@ -2,7 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import { Car, Mail, MapPin, Phone, ShieldCheck, Heart } from "lucide-react";
+import Image from "next/image";
+import { Mail, MapPin, Phone, ShieldCheck, Heart } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -15,8 +16,14 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2.5">
-              <div className="w-9 h-9 bg-[#004d3d] rounded-xl flex items-center justify-center text-white font-black shadow-md">
-                <Car className="w-4.5 h-4.5" />
+              <div className="relative w-9 h-9 bg-black rounded-xl overflow-hidden shadow-md">
+                <Image
+                  src="/logo.avif"
+                  alt="KörNu Trafikskola logotyp"
+                  fill
+                  sizes="36px"
+                  className="object-contain p-0.5"
+                />
               </div>
               <div>
                 <span className="text-lg font-black text-[#004d3d] tracking-tight">KORNU</span>

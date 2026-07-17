@@ -36,7 +36,7 @@ const PACKAGES: Package[] = [
     price: 4900,
     lessons: 5,
     perks: ["5 Körlektioner (à 40 min)", "Digitalt Teori-paket", "Körkortsboken App", "Personlig studieplan"],
-    image: "/images/theory-classroom.jpg",
+    image: "/kornu.webp",
   },
   {
     id: "silver",
@@ -46,7 +46,7 @@ const PACKAGES: Package[] = [
     lessons: 10,
     perks: ["10 Körlektioner", "Riskettan (Teori)", "Digitalt Teori-paket", "Obegränsade teoriprov", "Låna bil till prov"],
     popular: true,
-    image: "/images/instructor-teaching.jpg",
+    image: "/kornu.webp",
   },
   {
     id: "gold",
@@ -55,7 +55,7 @@ const PACKAGES: Package[] = [
     price: 15200,
     lessons: 15,
     perks: ["15 Körlektioner", "Riskettan & Risktvåan", "Komplett teoripaket", "Låna bil till uppkörning", "Garanterat provbokning"],
-    image: "/images/halkbana-risk2.jpg",
+    image: "/kornu.webp",
   },
   {
     id: "platinum",
@@ -64,7 +64,7 @@ const PACKAGES: Package[] = [
     price: 24500,
     lessons: 25,
     perks: ["25 Körlektioner", "Riskettan + Risktvåan", "Handledarutbildning ingår", "Teorigaranti (vi betalar omprov)", "Prioriterad tid"],
-    image: "/images/hero-driving-school.jpg",
+    image: "/kornu.webp",
   },
 ];
 
@@ -157,7 +157,7 @@ export default function HomePage() {
 
             <div className="lg:col-span-5 space-y-3">
               <div className="relative rounded-3xl overflow-hidden shadow-xl border border-emerald-100 aspect-[4/3] bg-slate-100">
-                <Image src="/images/hero-driving-school.jpg" alt="Kornu övningsbil Tesla Model 3 i Stockholm"
+                <Image src="/kornu.webp" alt="Kornu övningsbil Tesla Model 3 i Stockholm"
                   fill sizes="(max-width:1024px) 100vw, 40vw" className="object-cover" priority />
                 <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1.5 shadow-sm">
                   <span className="text-[10px] font-extrabold text-[#004d3d] uppercase tracking-wider inline-flex items-center gap-1">
@@ -283,10 +283,10 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
-              { src: "/images/hero-driving-school.jpg", alt: "Tesla övningsbil" },
-              { src: "/images/instructor-teaching.jpg", alt: "Lärare och elev" },
-              { src: "/images/halkbana-risk2.jpg", alt: "Halkbana Risk 2" },
-              { src: "/images/gallery-students.jpg", alt: "Glada elever" },
+              { src: "/kornu.webp", alt: "Tesla övningsbil" },
+              { src: "/kornu.webp", alt: "Lärare och elev" },
+              { src: "/kornu.webp", alt: "Halkbana Risk 2" },
+              { src: "/kornu.webp", alt: "Glada elever" },
             ].map((img, i) => (
               <Link key={i} href="/gallery"
                 className="relative rounded-2xl overflow-hidden border border-slate-200 aspect-square group hover:shadow-lg hover:-translate-y-1 transition-all bg-slate-100">

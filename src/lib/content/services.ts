@@ -23,7 +23,7 @@ export const services: ServiceContent[] = [
       "Ta ditt B-körkort med manuell växellåda hos Kornu Trafikskola i Stockholm. Personliga körlektioner, teori och hög godkännandegrad. Boka idag!",
     price: 8400,
     duration: "Flexibel upplärningstid, oftast 6-10 veckor",
-    heroImage: "/images/instructor-teaching.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "Komplett utbildning för personbil med manuell växellåda. Vi vägleder dig från första körlektionen ända upp till godkänt förarprov.",
     longDescription:
@@ -63,7 +63,7 @@ export const services: ServiceContent[] = [
       "Ta körkort på automatväxlad Tesla Model 3 hos Kornu. Lugna, moderna elbilar med snabb acceleration och hög säkerhet. Boka din körkortsutbildning idag!",
     price: 8400,
     duration: "Flexibel upplärningstid",
-    heroImage: "/images/hero-driving-school.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "Allt fler väljer att ta körkort på automatväxlad elbil. Hos oss kör du i splitter nya Tesla Model 3 – perfekt för dig som värdesätter komfort och hållbarhet.",
     longDescription:
@@ -103,7 +103,7 @@ export const services: ServiceContent[] = [
       "Boka Riskettan (Risk 1) hos Kornu Trafikskola. Godkänd av Transportstyrelsen, 3.5 timmar, fika ingår. Giltig i 5 år.",
     price: 850,
     duration: "3,5 timmar (teoretisk)",
-    heroImage: "/images/theory-classroom.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "Den första obligatoriska riskutbildningen fokuserar på alkohol, droger, trötthet och andra mänskliga faktorer som påverkar din körsäkerhet.",
     longDescription:
@@ -141,7 +141,7 @@ export const services: ServiceContent[] = [
       "Boka Risktvåan (del 2) på Gillingebanan. Lär dig bromsa, styra och undvika sladd på halt väglag. Godkänd av Transportstyrelsen.",
     price: 2200,
     duration: "4,5 timmar (praktik)",
-    heroImage: "/images/halkbana-risk2.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "Praktisk halkkörning på säker bana. Du får öva på kraftig inbromsning, undanmanövrer och sladdkontroll under trygga förhållanden.",
     longDescription:
@@ -179,7 +179,7 @@ export const services: ServiceContent[] = [
       "Gå handledarutbildning hos Kornu. För både elev och handledare som vill övningsköra privat. Pris: 450 kr per person, fika ingår.",
     price: 450,
     duration: "3 timmar",
-    heroImage: "/images/theory-classroom.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "Obligatorisk kurs om du ska övningsköra privat med en handledare. Både elev och handledare måste gå kursen.",
     longDescription:
@@ -218,7 +218,7 @@ export const services: ServiceContent[] = [
       "Ta körkort på bara 10 dagar med vårt intensivpaket. 16 körlektioner, Riskettan, Risktvåan, teoripaket och uppkörning. Boka nu!",
     price: 18500,
     duration: "10 intensiva dagar",
-    heroImage: "/images/instructor-teaching.jpg",
+    heroImage: "/kornu.webp",
     shortIntro:
       "För dig som vill ta körkort snabbt. Vi paketerar alla steg – teori, riskutbildningar, körlektioner och prov – i ett tidsbestämt intensivupplägg.",
     longDescription:

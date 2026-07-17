@@ -24,7 +24,7 @@ export const posts: BlogPost[] = [
     date: "2025-10-12",
     author: "Stefan Bergman",
     readingTime: "4 min",
-    coverImage: "/images/hero-driving-school.jpg",
+    coverImage: "/kornu.webp",
     category: "Tips",
     content: [
       "Uppkörningen behöver inte vara en mardröm. Vår mångåriga erfarenhet säger att det i första hand handlar om förberedelse och mental inställning. Här är våra fem viktigaste tips.",
@@ -47,7 +47,7 @@ export const posts: BlogPost[] = [
     date: "2025-09-28",
     author: "Elena Nilsson",
     readingTime: "5 min",
-    coverImage: "/images/halkbana-risk2.jpg",
+    coverImage: "/kornu.webp",
     category: "Regler",
     content: [
       "Alla som tar B-körkort i Sverige måste genomföra två obligatoriska riskutbildningar: Riskettan (del 1) och Risktvåan (del 2). Båda är giltiga i fem år.",
@@ -68,7 +68,7 @@ export const posts: BlogPost[] = [
     date: "2025-08-15",
     author: "Karin Lindqvist",
     readingTime: "3 min",
-    coverImage: "/images/instructor-teaching.jpg",
+    coverImage: "/kornu.webp",
     category: "Elbil",
     content: [
       "När vi skulle förnya vår fordonsflotta 2023 valde vi att helt gå över till Tesla Model 3. Beslutet grundades i pedagogiska, miljömässiga och ekonomiska skäl.",
