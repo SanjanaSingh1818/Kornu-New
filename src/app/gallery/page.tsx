@@ -14,78 +14,73 @@ export const metadata: Metadata = {
 };
 
 const images = [
-  {
-    src: "/kornu.webp",
-    alt: "Tesla Model 3 övningsbil parkerad på Sveavägen",
-    caption: "Vår Tesla Model 3 med ÖVNINGSKÖR-skylt",
-    category: "Bilar",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Lärare som undervisar elev inne i bilen",
-    caption: "Stefan ger lugn och tydlig feedback under lektionen",
-    category: "Lektioner",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Bil i vattenplask på halkbana – Risk 2",
-    caption: "Praktisk nödbromskörning på Gillingebanan",
-    category: "Risk 2",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Elever i teoriklassrum med vägskyltar på skärm",
-    caption: "Vårt moderna teoriklassrum för Riskettan och teorigenomgång",
-    category: "Teori",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Glada elever som klarat körkortsprovet",
-    caption: "Stolta elever precis efter godkänt körprov!",
-    category: "Elever",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Vit Tesla Model 3 övningsbil ute på gatan",
-    caption: "En av våra elbilar redo för körlektion",
-    category: "Bilar",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Svenska vägmärken för teoriutbildning",
-    caption: "Lär dig alla vägmärken – klarar teorin lättare!",
-    category: "Teori",
-  },
-  {
-    src: "/kornu.webp",
-    alt: "Bil med lysande strålkastare på kväll",
-    caption: "Nattövningskörning tränar synförmåga och reaktion",
-    category: "Lektioner",
-  },
-  {
+    {
     src: "/kornu.webp",
     alt: "Flygfoto av rondell med bilar",
     caption: "Övning i komplexa trafikmiljöer – rondeller, korsningar",
-    category: "Trafik",
+    category: "Team",
   },
   {
-    src: "/kornu.webp",
+    src: "/Amran.webp",
+    alt: "Tesla Model 3 övningsbil parkerad på Sveavägen",
+    caption: "Vår Tesla Model 3 med ÖVNINGSKÖR-skylt",
+    category: "Students",
+  },
+  {
+    src: "/Bob.webp",
+    alt: "Lärare som undervisar elev inne i bilen",
+    caption: "specialiserad körlärare som undervisar elev i bilen",
+    category: "Students",
+  },
+  {
+    src: "/Elliot.webp",
+    alt: "Bil i vattenplask på halkbana – Risk 2",
+    caption: "Praktisk nödbromskörning på Gillingebanan",
+    category: "Students",
+  },
+  {
+    src: "/Faris.webp",
+    alt: "Elever i teoriklassrum med vägskyltar på skärm",
+    caption: "Vårt moderna teoriklassrum för Riskettan och teorigenomgång",
+    category: "Students",
+  },
+  {
+    src: "/gallery1.webp",
+    alt: "Glada elever som klarat körkortsprovet",
+    caption: "Stolta elever precis efter godkänt körprov!",
+    category: "Students",
+  },
+  {
+    src: "/img5.webp",
+    alt: "Vit Tesla Model 3 övningsbil ute på gatan",
+    caption: "En av våra elbilar redo för körlektion",
+    category: "Students",
+  },
+  {
+    src: "/Josef.webp",
+    alt: "Svenska vägmärken för teoriutbildning",
+    caption: "Lär dig alla vägmärken – klarar teorin lättare!",
+    category: "Students",
+  },
+  {
+    src: "/Kevin_1d853a57-4e3b-4437-87e6-333e80836813.webp",
+    alt: "Bil med lysande strålkastare på kväll",
+    caption: "Nattövningskörning tränar synförmåga och reaktion",
+    category: "Students",
+  },
+  {
+    src: "/Omar.webp",
     alt: "Övningsbil i sommarljus",
     caption: "Sommarlektioner med lång dagsljustid",
-    category: "Bilar",
+    category: "Students",
   },
   {
-    src: "/kornu.webp",
+    src: "/Zana.webp",
     alt: "Karin hjälper elev i bilen",
     caption: "Karin är specialiserad på elbil och automat",
-    category: "Lektioner",
+    category: "Students",
   },
-  {
-    src: "/kornu.webp",
-    alt: "Handledarutbildning i gruppformat",
-    caption: "Handledarutbildning – elev och handledare tillsammans",
-    category: "Teori",
-  },
+
 ];
 
 const categories = ["Alla", ...Array.from(new Set(images.map((i) => i.category)))];

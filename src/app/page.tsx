@@ -161,7 +161,7 @@ export default function HomePage() {
                   fill sizes="(max-width:1024px) 100vw, 40vw" className="object-cover" priority />
                 <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-full px-3 py-1.5 shadow-sm">
                   <span className="text-[10px] font-extrabold text-[#004d3d] uppercase tracking-wider inline-flex items-center gap-1">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" /> Tesla Model 3
+                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />Team
                   </span>
                 </div>
               </div>
@@ -283,10 +283,10 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
-              { src: "/kornu.webp", alt: "Tesla övningsbil" },
-              { src: "/kornu.webp", alt: "Lärare och elev" },
-              { src: "/kornu.webp", alt: "Halkbana Risk 2" },
-              { src: "/kornu.webp", alt: "Glada elever" },
+              { src: "/Amran.webp", alt: "Tesla övningsbil" },
+              { src: "/Bob.webp", alt: "Lärare och elev" },
+              { src: "/Elliot.webp", alt: "Halkbana Risk 2" },
+              { src: "/Faris.webp", alt: "Glada elever" },
             ].map((img, i) => (
               <Link key={i} href="/gallery"
                 className="relative rounded-2xl overflow-hidden border border-slate-200 aspect-square group hover:shadow-lg hover:-translate-y-1 transition-all bg-slate-100">
